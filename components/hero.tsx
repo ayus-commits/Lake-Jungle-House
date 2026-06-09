@@ -18,7 +18,7 @@ export function Hero() {
         transition={{ duration: 6, ease: "easeOut" }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/20 to-forest/85" />
-      <div className="container relative flex min-h-[92vh] flex-col justify-end pb-28 pt-36">
+      <div className="container relative z-10 flex min-h-[60vh] flex-col justify-end pb-8 pt-36 md:min-h-[92vh] md:pb-48 lg:pb-44">
         <motion.div initial={{ opacity: 0, y: 35 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}>
           <p className="text-sm font-semibold uppercase tracking-[0.32em] text-gold">Luxury Boutique Homestay</p>
           <h1 className="mt-5 max-w-4xl font-serif text-5xl leading-none text-balance md:text-7xl">
@@ -35,7 +35,7 @@ export function Hero() {
           </div>
         </motion.div>
       </div>
-      <div className="absolute inset-x-0 bottom-6">
+      <div className="relative z-10 pb-6 md:absolute md:inset-x-0 md:bottom-6 md:pb-0">
         <form className="container">
           <div className="glass grid gap-3 rounded-lg p-4 shadow-glass md:grid-cols-[1fr_1fr_0.8fr_auto]">
             {["Check-in", "Check-out"].map((label) => (

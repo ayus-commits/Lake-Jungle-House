@@ -46,8 +46,10 @@ export default function ContactPage() {
               <iframe
                 title="Lake Jungle House Nainital map"
                 className="h-80 w-full"
+                allowFullScreen
                 loading="lazy"
-                src="https://www.google.com/maps?q=Nainital%20Uttarakhand%20India&output=embed"
+                referrerPolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3865.4960896811845!2d79.4545358759322!3d29.392807275258253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a0a1004799bded%3A0x2cf2a82b547a5b85!2sLake%20Jungle%20House!5e1!3m2!1sen!2sin!4v1780996254247!5m2!1sen!2sin"
               />
             </div>
           </div>
