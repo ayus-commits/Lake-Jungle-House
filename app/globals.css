@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 37 48% 96%;
+  --foreground: 154 30% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 154 30% 13%;
+  --primary: 154 32% 18%;
+  --primary-foreground: 40 56% 96%;
+  --secondary: 207 64% 31%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 39 40% 91%;
+  --muted-foreground: 153 10% 36%;
+  --accent: 45 65% 52%;
+  --accent-foreground: 154 30% 13%;
+  --border: 38 24% 81%;
+  --input: 38 24% 81%;
+  --ring: 45 65% 52%;
+}
+
+.dark {
+  --background: 156 28% 8%;
+  --foreground: 39 48% 94%;
+  --card: 155 25% 12%;
+  --card-foreground: 39 48% 94%;
+  --primary: 39 48% 94%;
+  --primary-foreground: 154 32% 18%;
+  --secondary: 205 52% 28%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 154 22% 16%;
+  --muted-foreground: 38 20% 74%;
+  --accent: 45 65% 52%;
+  --accent-foreground: 154 30% 13%;
+  --border: 154 20% 22%;
+  --input: 154 20% 22%;
+  --ring: 45 65% 52%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+::selection {
+  background: #d4af37;
+  color: #10261f;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.glass {
+  background: rgb(255 255 255 / 0.72);
+  border: 1px solid rgb(255 255 255 / 0.42);
+  backdrop-filter: blur(20px);
+}
+
+.dark .glass {
+  background: rgb(22 44 36 / 0.72);
+  border-color: rgb(255 255 255 / 0.12);
+}
+
+.image-sheen::after {
+  background: linear-gradient(120deg, transparent, rgb(255 255 255 / 0.28), transparent);
+  content: "";
+  inset: 0;
+  position: absolute;
+  transform: translateX(-120%);
+  transition: transform 900ms ease;
+}
+
+.image-sheen:hover::after {
+  transform: translateX(120%);
+}
